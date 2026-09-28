@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "sample": true,
+  "label": { "zh": "个人主页", "en": "Portfolio" },
+  "profile": {
+    "name": { "zh": "你的姓名", "en": "Your Name" },
+    "eyebrow": { "zh": "个人主页 · 精选经历", "en": "PORTFOLIO · SELECTED EXPERIENCE" },
+    "headline": { "zh": "保持好奇，\n把想法变成作品。", "en": "Stay curious.\nMake ideas real." },
+    "bio": { "zh": "这里将介绍你的关注领域、工作方式与独特经历。让每一段探索，都有清晰的表达。", "en": "A space for your interests, your approach, and the experiences that shape your work. Every exploration has a story." },
+    "location": { "zh": "所在城市", "en": "Your city" },
+    "email": "",
+    "avatar": "",
+    "skills": ["Research", "Strategy", "Design", "Technology"]
+  },
+  "items": [
+    { "id": "project-1", "type": "project", "date": "2025 — 2026", "title": { "zh": "从问题到解决方案", "en": "From question to solution" }, "subtitle": { "zh": "项目示例 01 · 研究与实践", "en": "SAMPLE 01 · RESEARCH & PRACTICE" }, "description": { "zh": "在这里展示一个代表性项目：你发现了什么问题，如何推进，以及最终带来了什么改变。", "en": "Introduce a representative project: the problem you discovered, your approach, and what changed as a result." }, "details": { "zh": "项目背景\n填写问题背景与目标。\n\n我的贡献\n介绍你的职责、方法与关键决策。\n\n结果与反思\n填入可验证的成果与收获。", "en": "Context\nDescribe the problem and objective.\n\nMy contribution\nExplain your role, methods, and key decisions.\n\nOutcomes\nAdd verified results and lessons learned." }, "tags": ["Research", "Strategy"], "link": "" },
+    { "id": "project-2", "type": "project", "date": "2024 — 2025", "title": { "zh": "让复杂变得清晰", "en": "Making complexity clear" }, "subtitle": { "zh": "项目示例 02 · 系统与体验", "en": "SAMPLE 02 · SYSTEMS & EXPERIENCE" }, "description": { "zh": "用简洁的叙述呈现另一个项目。它可以来自工作、研究、独立创作或你长期投入的兴趣。", "en": "Tell the story of another project, from work, research, independent practice, or a long-standing interest." }, "details": { "zh": "项目背景\n填写项目背景。\n\n过程与成果\n填写具体行动和成果。", "en": "Context\nAdd your project background.\n\nProcess & outcomes\nDescribe specific actions and results." }, "tags": ["Design", "Technology"], "link": "" },
+    { "id": "experience-1", "type": "experience", "date": "2025 — 至今", "title": { "zh": "一段值得讲述的经历", "en": "An experience worth sharing" }, "subtitle": { "zh": "组织 / 团队 · 你的角色", "en": "Organization / Team · Your role" }, "description": { "zh": "介绍这一阶段的职责、贡献与收获。时间线可以涵盖工作、实习、研究与个人探索。", "en": "Describe your responsibilities, contributions, and learning. This timeline can include work, internships, research, and personal exploration." }, "details": { "zh": "", "en": "" }, "tags": [], "link": "" },
+    { "id": "education-1", "type": "education", "date": "2021 — 2025", "title": { "zh": "学校 / 教育机构", "en": "University / Institution" }, "subtitle": { "zh": "学位 · 专业方向", "en": "Degree · Field of study" }, "description": { "zh": "相关课程、研究方向或重要学习经历。", "en": "Relevant coursework, research interests, or learning experiences." }, "details": { "zh": "", "en": "" }, "tags": [], "link": "" },
+    { "id": "award-1", "type": "award", "date": "2025", "title": { "zh": "奖项或专业认可", "en": "Award or recognition" }, "subtitle": { "zh": "颁发机构 · 奖项级别", "en": "Awarding body · Distinction" }, "description": { "zh": "简要说明获奖背景与你的贡献。", "en": "Briefly describe the context and your contribution." }, "details": { "zh": "", "en": "" }, "tags": [], "link": "" }
+  ],
+  "pdf": null
+}
