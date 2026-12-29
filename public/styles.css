@@ -6,3 +6,10 @@
 .hero-avatar img{object-position:center top}
 .timeline-date:empty{display:none}
 @media(min-width:900px){.project-grid>.project-card:first-child:nth-last-child(3){grid-column:1/-1;display:grid;grid-template-columns:.8fr 1.2fr}.project-grid>.project-card:first-child:nth-last-child(3) .project-visual{height:100%;min-height:260px}.project-grid>.project-card:first-child:nth-last-child(3) .project-body{padding:36px}}
+.project-card{display:flex;flex-direction:column}
+.project-body{display:flex;flex:1;flex-direction:column}
+.project-bottom{margin-top:auto}
+.modal .details strong{color:var(--fg);font-size:1.07em;font-weight:600}
+.modal h2,.project-body h3{text-wrap:balance}
+.modal{overscroll-behavior:contain}
+@media(max-width:540px){.modal h2{font-size:24px;padding-right:0;clear:both}.modal .eyebrow{min-height:32px;display:flex;align-items:center}.project-visual .visual-label{left:20px;right:16px;letter-spacing:.06em}}

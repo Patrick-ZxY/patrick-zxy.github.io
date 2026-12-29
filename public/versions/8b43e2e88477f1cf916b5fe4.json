@@ -11,16 +11,16 @@
       "en": "Xiyuan Zhou"
     },
     "eyebrow": {
-      "zh": "AI 应用 · 信息安全 · 内容创作",
-      "en": "AI APPLICATIONS · SECURITY · COMMUNICATION"
+      "zh": "智能体开发 · 知识检索 · 信息安全",
+      "en": "AI AGENTS · RETRIEVAL · SECURITY"
     },
     "headline": {
       "zh": "让技术可靠，\n让表达清晰。",
       "en": "Build with care.\nMake ideas clear."
     },
     "bio": {
-      "zh": "我在北京航空航天大学攻读电子信息硕士，本科毕业于西南大学信息安全专业。关注 AI 应用、RAG 与 Agent 的工程实现，也在校园媒体运营与教学中探索如何把复杂问题讲清楚。",
-      "en": "I am pursuing a master's degree in Electronic Information at Beihang University, after studying Information Security at Southwest University. My interests span AI applications, RAG, and agent engineering, alongside a continuing exploration of communication through campus media and teaching."
+      "zh": "我是周曦源，北京航空航天大学电子信息硕士在读，本科就读于西南大学信息安全专业。我在同花顺参与开发金融智能体，主要做个人助手的任务派发和工具调用。我也在研究如何让问答系统给出可核对的原文依据。",
+      "en": "I’m Xiyuan Zhou, a master’s student in Electronic Information at Beihang University. I studied Information Security at Southwest University. At Hithink RoyalFlush, I worked on task routing and tools for a personal finance assistant. I also build question-answering systems that let readers check the sources behind each answer."
     },
     "location": {
       "zh": "",
@@ -29,17 +29,47 @@
     "email": "zhouxiyuan@buaa.edu.cn",
     "avatar": "data:image/jpeg;base64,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",
     "skills": [
+      "TypeScript",
+      "Node.js",
       "Python",
-      "RAG & Agents",
-      "Web Security",
-      "Communication"
+      "MCP",
+      "RAG",
+      "PostgreSQL"
     ]
   },
   "items": [
     {
+      "id": "project-financial-assistant",
+      "type": "project",
+      "date": "2026.10 — 2026.12",
+      "title": {
+        "zh": "金融智能体平台与个人助手",
+        "en": "A personal assistant for financial research"
+      },
+      "subtitle": {
+        "zh": "同花顺 · 团队项目",
+        "en": "HITHINK ROYALFLUSH · TEAM PROJECT"
+      },
+      "description": {
+        "zh": "用户在一个对话里就能让助手在本机生成自选股看板、在云端汇总新闻。任务执行期间，可以补充要求、查看进度，也可以随时停止。",
+        "en": "From a single conversation, users can build a watchlist dashboard on their computer and summarize news in the cloud. They can refine a request, check progress or stop a running task."
+      },
+      "details": {
+        "zh": "个人助手如何处理任务\n助手结合用户偏好和对话记忆回答问题，把耗时任务交给后台执行，完成后将结果发回原对话。用户还可以设置持续关注，由独立服务定期检查变化，再通过助手接收报告。\n\n我负责的部分\n• 任务派发。通过 WebSocket 同步设备能力与授权状态。需要访问本地文件时，助手选择已获授权的设备。撤销权限后，助手停止向这台设备派发任务。\n• 会话恢复。用户切换目录后，从会话事件恢复最新工作目录和智能体配置，执行前再次检查路径权限，让助手能安全续接已有项目。\n• 自选股工具。用户确认股票和分组后才执行增删。重复请求只写入一次，写入后回读列表核对。结果不明确时，先查询实际状态再决定下一步。\n\n如何验证\n我在一台 Mac 上分别验证了本机生成看板、云端汇总新闻和撤权后的派发行为。另为命令行和个人助手各设计了 25 道英文评测题，通过工具调用记录和后台回执排查超时与结果错配。",
+        "en": "How the assistant works\nThe assistant draws on user preferences and conversation history. It delegates longer tasks to background workers and returns the results to the same conversation. A separate monitoring service runs recurring checks and sends reports through the assistant.\n\nMy contributions\n• Task routing. I used WebSocket updates to track device capabilities and permissions. Tasks that need local files go to an authorized computer. Revoking access stops new tasks from reaching that device.\n• Session recovery. I restored the latest working directory and agent settings from session events. Before resuming a project, the assistant checks that it still has permission to use the path.\n• Watchlist tools. Users confirm the stock and watchlist group before a change. I made writes idempotent and verified them by reading the list back. If the outcome was unclear, the tool checked the current state first.\n\nValidation\nOn one Mac, I tested local dashboard creation, cloud news summaries and routing after access was revoked. I also wrote 25 English evaluation cases each for the command line and the assistant, then compared tool traces with background task results to diagnose timeouts and mismatched responses."
+      },
+      "tags": [
+        "TypeScript",
+        "Node.js",
+        "WebSocket",
+        "MCP"
+      ],
+      "link": ""
+    },
+    {
       "id": "project-multimodal-rag",
       "type": "project",
-      "date": "2026.08 — 至今",
+      "date": "2026.05 — 2026.08",
       "title": {
         "zh": "多模态 RAG 与 Agent 问答系统",
         "en": "Multimodal RAG & Agent System"
@@ -49,17 +79,17 @@
         "en": "PERSONAL PROJECT · RETRIEVAL & TOOL USE"
       },
       "description": {
-        "zh": "将文字、图片、知识库检索与工具调用整合到同一问答流程，探索可追溯的回答与多步任务处理。",
-        "en": "Bringing text, images, knowledge retrieval, and tool use into one conversational workflow, with a focus on traceable answers and multi-step tasks."
+        "zh": "输入一段文字、一张截图或一幅图表，系统从知识库中找出相关段落，回答时附上原文引用，方便逐条核对。",
+        "en": "Ask a question with text, a screenshot or a chart. The system retrieves relevant passages and cites them alongside the answer so readers can verify the source."
       },
       "details": {
-        "zh": "项目背景\n面向知识库问答、截图文字理解与图表解读，构建图文输入与检索增强生成流程。\n\n实现内容\n• 接入文字和图片消息，并按内容选择对应的模型调用流程。\n• 结合向量检索与中文二元组 TF-IDF，提供带引用的知识库回答。\n• 实现 ReAct 与 function calling 两种工具调用模式，连接检索、计算、时间与联网搜索工具。\n• 使用 CLI 与 Gradio 提供交互入口，并以 Recall@K 和离线冒烟测试检查检索与运行结果。\n\n关注的问题\n回答来源能否追溯、工具权限是否清晰，以及模型输出能否被验证。",
-        "en": "Context\nA multimodal workflow for knowledge-base questions, screenshot text, and chart interpretation.\n\nImplementation\n• Text and image messages with content-based model routing.\n• Hybrid retrieval combining vector similarity and Chinese-bigram TF-IDF, with cited answers.\n• ReAct and function-calling modes connected to retrieval, calculation, time, and web-search tools.\n• CLI and Gradio interfaces, with Recall@K evaluation and offline smoke tests.\n\nFocus\nSource traceability, clear tool permissions, and verifiable outputs."
+        "zh": "检索与排序\n用 Python 将文档切成 500 字的片段，相邻片段重叠 50 字，减少上下文在段落边界处丢失。用 FAISS 建立向量索引，将余弦相似度和中文二元组 TF-IDF 得分结合起来排序，并用 Recall@K 评估召回效果。\n\n生成带来源的回答\n根据文本、截图或图表选择模型，将排名前四的片段与最近十条消息一起传给模型，并在回答中保留原文引用。\n\n工具与交互\n实现 ReAct 和函数调用两种模式，接入知识库检索、计算、时间查询和联网搜索工具。通过命令行和 Gradio 提供交互入口，用离线冒烟测试检查基本流程。",
+        "en": "Retrieval and ranking\nI split documents into 500-character passages with a 50-character overlap to preserve context across boundaries. I built a FAISS index, combined cosine similarity with Chinese bigram TF-IDF scores and measured retrieval with Recall@K.\n\nAnswers with citations\nThe system selects a model based on the input type. It supplies the top four passages and the ten most recent messages, then cites the original text in the answer.\n\nTools and interfaces\nI implemented ReAct and function calling for knowledge retrieval, calculations, time queries and web search. I built command-line and Gradio interfaces and ran offline smoke tests for the main workflows."
       },
       "tags": [
         "Python",
+        "FAISS",
         "RAG",
-        "Agents",
         "Gradio"
       ],
       "link": ""
@@ -117,6 +147,29 @@
         "Django",
         "Vue.js"
       ],
+      "link": ""
+    },
+    {
+      "id": "experience-hithink",
+      "type": "experience",
+      "date": "2026.10 — 2026.12",
+      "title": {
+        "zh": "Agent 开发工程师（实习）",
+        "en": "AI Agent Development Intern"
+      },
+      "subtitle": {
+        "zh": "同花顺 · 金融智能体平台",
+        "en": "Hithink RoyalFlush · Financial AI platform"
+      },
+      "description": {
+        "zh": "我负责个人助手在本机与云端之间的任务派发，修复了切换工作目录后无法继续原会话的问题。为自选股增删工具加入用户确认和写后核验，并搭建覆盖命令行、云端对话和个人助手的评测流程。",
+        "en": "I built task routing between desktop and cloud and fixed a bug that prevented users from resuming a session after changing directories. I added user confirmation and read-back checks to watchlist updates and built an evaluation workflow for the command line, cloud chat and personal assistant."
+      },
+      "details": {
+        "zh": "",
+        "en": ""
+      },
+      "tags": [],
       "link": ""
     },
     {
@@ -237,8 +290,8 @@
         "en": "Electronic Information · Master's student"
       },
       "description": {
-        "zh": "在电子信息领域继续学习，关注人工智能应用、工程实现与安全问题。",
-        "en": "Continuing graduate study in Electronic Information, with interests in AI applications, engineering, and security."
+        "zh": "预计 2029 年 6 月毕业。关注智能体的工具调用、检索增强生成与执行权限管理。",
+        "en": "Expected graduation in June 2029. My interests include agent tool use, retrieval-augmented generation and access control."
       },
       "details": {
         "zh": "",
@@ -262,6 +315,29 @@
       "description": {
         "zh": "学习密码学、网络通信安全、数据结构与算法、嵌入式系统与安全等课程，并完成容器化 Web 应用防火墙毕业设计。",
         "en": "Studied cryptography, network security, data structures and algorithms, and embedded-system security, completing a thesis on a containerized web application firewall."
+      },
+      "details": {
+        "zh": "",
+        "en": ""
+      },
+      "tags": [],
+      "link": ""
+    },
+    {
+      "id": "award-beihang-scholarship",
+      "type": "award",
+      "date": "",
+      "title": {
+        "zh": "校级三等奖学金",
+        "en": "Third-class University Scholarship"
+      },
+      "subtitle": {
+        "zh": "北京航空航天大学",
+        "en": "Beihang University"
+      },
+      "description": {
+        "zh": "硕士阶段获得的校级奖学金。",
+        "en": "A university scholarship awarded during my master’s studies."
       },
       "details": {
         "zh": "",
@@ -308,6 +384,29 @@
       "description": {
         "zh": "本科阶段获得的学生工作荣誉。",
         "en": "Recognition for student leadership during undergraduate study."
+      },
+      "details": {
+        "zh": "",
+        "en": ""
+      },
+      "tags": [],
+      "link": ""
+    },
+    {
+      "id": "award-outstanding-intern",
+      "type": "award",
+      "date": "",
+      "title": {
+        "zh": "优秀实习生",
+        "en": "Outstanding Intern"
+      },
+      "subtitle": {
+        "zh": "西南大学",
+        "en": "Southwest University"
+      },
+      "description": {
+        "zh": "本科实习期间获得的荣誉。",
+        "en": "Recognition for my undergraduate internship."
       },
       "details": {
         "zh": "",
